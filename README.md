@@ -5,8 +5,8 @@ With each level, the sequence becomes longer and more challenging.
 
 ---
 
-# 🚀 Live Demo
-https://your-live-link.com
+## 🚀 Live Demo
+https://praveen9821.github.io/Simon-Game/
 
 ---
 
